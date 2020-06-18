@@ -2,4 +2,4 @@ Signaling is required to set up a WebRTC connection. The source code is availabl
 
 ### Security
 
-The signaling is the most sensitive place for establishing a connection. Currently it is not protected in a specific way, but it will be rewritten to be completely agnostic of contents in order to allow true [E2EE](https://en.wikipedia.org/wiki/End-to-end_encryption).
+The signaling is the most sensitive place for establishing a connection. **Currently it is not protected** in a specific way, but it will be rewritten to be completely agnostic of contents in order to allow true [E2EE](https://en.wikipedia.org/wiki/End-to-end_encryption).
