@@ -1,0 +1,5 @@
+Signaling is required to set up a WebRTC connection. The source code is available at https://github.com/holtwick/briefing/tree/master/signal The actual installation is based in Germany/Bavaria at [Hetzner Online](https://www.hetzner.de/cloud).
+
+### Security
+
+The signaling is the most sensitive place for establishing a connection. Currently it is not protected in a specific way, but it will be rewritten to be completely agnostic of contents in order to allow true [E2EE](https://en.wikipedia.org/wiki/End-to-end_encryption).
