@@ -1,0 +1,1 @@
+Written by [Dirk Holtwick](https://holtwick.de?ref=gh&kw=briefing) - Titter [@holtwick](https://twitter.com/holtwick)
