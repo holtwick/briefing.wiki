@@ -1,1 +1,1 @@
-Written by [Dirk Holtwick](https://holtwick.de?ref=gh&kw=briefing) - Twitter [@holtwick](https://twitter.com/holtwick) - [brie.fi/ng](?ref=gh&kw=briefing)
+[brie.fi/ng](?ref=gh&kw=briefing) // Written by [Dirk Holtwick](https://holtwick.de?ref=gh&kw=briefing) // Twitter [@holtwick](https://twitter.com/holtwick) - 
