@@ -26,6 +26,7 @@
 
 ### Similar Projects
 
+- [AppRTC](https://github.com/webrtc/apprtc)
 - [Meething](https://github.com/meething/meething)
 - [PeerCalls](https://github.com/peer-calls/peer-calls)
 - [ZipCall.io](https://github.com/ianramzy/decentralized-video-chat)
