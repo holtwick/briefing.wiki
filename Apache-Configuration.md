@@ -1,6 +1,6 @@
 Sample `.htaccess` file for Apache:
 
-```
+```apache
 # (C)opyright Dirk Holtwick, 2020-05-11 <dirk.holtwick@gmail.com>
 
 RewriteEngine on
