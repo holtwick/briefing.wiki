@@ -26,10 +26,25 @@
 
 ### Similar Projects
 
+#### Source Code
+
 - [AppRTC](https://github.com/webrtc/apprtc)
 - [Meething](https://github.com/meething/meething)
 - [PeerCalls](https://github.com/peer-calls/peer-calls)
 - [ZipCall.io](https://github.com/ianramzy/decentralized-video-chat)
 
+#### Commerical Projects
+
+- [WhereBy](https://whereby.com/)
 - [Twilio](https://www.twilio.com/video)
 - [Room.sh](https://room.sh)
+- Jitsi
+- Zoom
+- Google Hangouts 
+- Skype / MS Teams
+- Slack Video Calls
+- WebEx
+- Apple Facetime
+- Signal Video
+- [MeetSpace](https://www.meetspaceapp.com/)
+- [xroom](https://xroom.app/)
