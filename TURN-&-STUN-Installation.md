@@ -34,3 +34,16 @@ proc-user=turnserver
 proc-group=turnserver
 ```
 
+---
+
+Docker might be an alternative, but I didn't try by myself:
+
+- https://hub.docker.com/r/instrumentisto/coturn
+- https://gabrieltanner.org/blog/turn-server
+
+---
+
+Test if it is working:
+
+- https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/
+- https://icetest.info/
