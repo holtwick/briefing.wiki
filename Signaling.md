@@ -20,3 +20,15 @@ RewriteRule /(.*)           http://127.0.0.1:4444/$1 [P,L]
 ProxyPass "/" "http://127.0.0.1:4444/"
 ProxyPassReverse "/" "http://127.0.0.1:4444/"
 ```
+
+### Lightweight
+
+The Signaling Server is super lightweight and did run 11 months without restart and any troubles (as of April 2021):
+
+```txt
+┌─────┬──────────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬ 
+│ id  │ name               │ namespace    │ version  │ mode     │ pid       │ uptime  │ ↺    │ status     │ cpu       │ mem       │  
+├─────┼──────────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼ 
+│ 0   │ signal-server      │ default      │ 1.0.0    │ fork     │ xxx       │ 11M     │ 0    │ online     │ 0%        │ 144.8mb   │  
+└─────┴──────────────────┴─────────────┴─────────┴─────────┴──────────┴────────┴──────┴───────────┴──────────┴──────────┴ 
+```
