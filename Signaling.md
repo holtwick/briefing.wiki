@@ -26,6 +26,7 @@ ProxyPassReverse "/" "http://127.0.0.1:4444/"
 The Signaling Server is super lightweight and did run 11 months without restart and any troubles (as of April 2021):
 
 ```txt
+$ pm2 status
 ┌─────┬──────────────────┬─────────────┬─────────┬─────────┬──────────┬────────┬──────┬───────────┬──────────┬──────────┬ 
 │ id  │ name               │ namespace    │ version  │ mode     │ pid       │ uptime  │ ↺    │ status     │ cpu       │ mem       │  
 ├─────┼──────────────────┼─────────────┼─────────┼─────────┼──────────┼────────┼──────┼───────────┼──────────┼──────────┼ 
