@@ -1,4 +1,4 @@
-Signaling is required to set up a WebRTC connection. The source code is available at https://github.com/holtwick/briefing/tree/master/signal The actual installation is based in Germany/Bavaria at [Hetzner Online](https://www.hetzner.de/cloud).
+Signaling is required to set up a WebRTC connection. The source code is available at https://github.com/holtwick/briefing/tree/master/signal The actual installation is based in Germany/Bavaria at [Hetzner Online](https://hetzner.cloud/?ref=thK9VpOJK5Sg).
 
 ### Security
 
