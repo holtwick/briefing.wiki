@@ -1,3 +1,4 @@
+> This wiki is no longer maintained. Please refer to the files in the [docs](https://github.com/holtwick/briefing/docs) folder instead.
 
 _Why starting another video conference tool?_
 
